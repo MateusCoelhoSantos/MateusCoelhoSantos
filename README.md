@@ -48,13 +48,16 @@ Plataforma de Service Desk para gerenciar chamados, com recursos de inteligênci
 `PHP` `Laravel` `PostgreSQL` `Ollama` `React` `TypeScript`
 
 ### [WebAgenda](https://github.com/MateusCoelhoSantos/WebAgenda)
-Sistema web de agendamento para hotéis.
+Sistema web de gestão de reservas para hotéis e pousadas, criado como TCC e depois reformulado para poder ser oferecido a outros negócios.
 
-- Gerenciamento de clientes, quartos (com imagens) e reservas
-- Agenda de reservas
-- Cadastro de usuários, login, perfil com foto e recuperação de senha por e-mail
+- **Painel e calendário:** ocupação do dia, próximas reservas, mapa de ocupação e calendário em mês, semana e lista
+- **Cadastros:** clientes, quartos em cards com galeria de fotos e reservas com aviso de conflito de datas
+- **Contas:** login, perfil com foto e recuperação de senha por e-mail
+- **Interface:** tema claro e escuro, adaptada para celular e computador
+- **Segurança:** ações que alteram dados protegidas com token CSRF, e senhas fora do código
+- **Publicação:** pronto para hospedagem compartilhada, com banco e configuração separados
 
-`PHP` `MySQL` `PHPMailer`
+`PHP` `MySQL` `Bootstrap` `FullCalendar` `PHPMailer`
 
 ### [Salve o Meio Ambiente](https://github.com/MateusCoelhoSantos/SalveOMeioAmbiente)
 Jogo educacional 2D, em desenvolvimento, criado para a disciplina de Projeto de Extensão da faculdade.
